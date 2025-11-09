@@ -1,0 +1,83 @@
+body {
+  font-family: sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  color: #1d3557;
+}
+
+#filter-buttons {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  background-color: #fff;
+  border: 1px solid #1d3557;
+  color: #1d3557;
+  padding: 10px 20px;
+  margin: 0 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.filter-btn:hover {
+  background-color: #457b9d;
+  color: #fff;
+}
+
+.filter-btn.active {
+  background-color: #1d3557;
+  color: #fff;
+}
+
+#matches-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.match-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.match-card h2 {
+  font-size: 1.2em;
+  margin: 0 0 10px;
+  color: #457b9d;
+}
+
+.match-card p {
+  margin: 5px 0;
+}
+
+.match-card .category {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  color: #fff;
+}
+
+.match-card .Cricket {
+  background-color: #fca311;
+}
+
+.match-card .Football {
+  background-color: #14213d;
+}
